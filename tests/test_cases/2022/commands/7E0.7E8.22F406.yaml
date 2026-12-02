@@ -14,5 +14,10 @@ test_cases:
     7E80462F40684
     7E803410D44
 - expected_values:
+    CX30_STFT: 4.6875
+  response: |-
+    7E80462F40686
+    7E803410D0C
+- expected_values:
     CX30_STFT: 16.40625
   response: 7E80462F40695
