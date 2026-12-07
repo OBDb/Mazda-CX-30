@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F411
 test_cases:
 - expected_values:
-    CX30_INT_SHUTTER_VLV_POS: 10.58824
-  response: 7E80462F4111B
+    CX30_INT_SHUTTER_VLV_POS: 10.19608
+  response: 7E80462F4111A
 - expected_values:
     CX30_INT_SHUTTER_VLV_POS: 66.66667
   response: 7E80462F411AA
