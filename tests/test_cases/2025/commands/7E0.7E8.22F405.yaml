@@ -4,5 +4,5 @@ test_cases:
     CX30_CYL_HEAD_T_7E0_2: 58
   response: 7E80462F40562
 - expected_values:
-    CX30_CYL_HEAD_T_7E0_2: 60
-  response: 7E80462F40564
+    CX30_CYL_HEAD_T_7E0_2: 70
+  response: 7E80462F4056E

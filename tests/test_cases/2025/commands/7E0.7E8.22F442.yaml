@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
+    CX30_BAT_V_7E0: 13.477
+  response: 7E80562F44234A5
+- expected_values:
     CX30_BAT_V_7E0: 13.686
   response: 7E80562F4423576
 - expected_values:
-    CX30_BAT_V_7E0: 13.709
-  response: 7E80562F442358D
-- expected_values:
-    CX30_BAT_V_7E0: 13.712
-  response: 7E80562F4423590
+    CX30_BAT_V_7E0: 13.78
+  response: 7E80562F44235D4
