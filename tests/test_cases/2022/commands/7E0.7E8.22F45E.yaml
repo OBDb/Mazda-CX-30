@@ -17,5 +17,5 @@ test_cases:
     CX30_ENG_FUEL_RATE: 12.75
   response: 7E80562F45E00FF
 - expected_values:
-    CX30_ENG_FUEL_RATE: 12.85
-  response: 7E80562F45E0101
+    CX30_ENG_FUEL_RATE: 34.25
+  response: 7E80562F45E02AD
