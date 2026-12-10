@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F405
+test_cases:
+- expected_values:
+    CX30_CYL_HEAD_T_7E0_2: 31
+  response: 7E80462F40547
+- expected_values:
+    CX30_CYL_HEAD_T_7E0_2: 93
+  response: 7E80462F40585
