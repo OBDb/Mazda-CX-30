@@ -16,5 +16,5 @@ test_cases:
     CX30_PCM_VEH_ODO: 91766.8
   response: 7E80762F4A6000E00A4
 - expected_values:
-    CX30_PCM_VEH_ODO: 104862.9
-  response: 7E80762F4A600100035
+    CX30_PCM_VEH_ODO: 111417.4
+  response: 7E80762F4A60011003E
