@@ -1,8 +1,8 @@
 command_id: 726.72E.22D927
 test_cases:
 - expected_values:
-    CX30_TT_FR: -2
-  response: 72E0462D92730
+    CX30_TT_FR: -5
+  response: 72E0462D9272D
 - expected_values:
     CX30_TT_FR: 57
   response: 72E0462D9276B
