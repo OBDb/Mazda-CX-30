@@ -33,6 +33,30 @@ test_cases:
     7E80641347E777FEE
     7E803410D47
 - expected_values:
+    LAMBDA11_CURRENT: 0.99554
+    O2S11_CURRENT: 0.01172
+  response: |-
+    7E80641347F6E8003
+    7E803410D71
+- expected_values:
+    LAMBDA11_CURRENT: 0.9957
+    O2S11_CURRENT: 0.01562
+  response: |-
+    7E80641347F738004
+    7E803410D79
+- expected_values:
+    LAMBDA11_CURRENT: 1.00549
+    O2S11_CURRENT: 0.01562
+  response: |-
+    7E806413480B48004
+    7E803410D71
+- expected_values:
+    LAMBDA11_CURRENT: 1.00549
+    O2S11_CURRENT: 0.04688
+  response: |-
+    7E806413480B4800C
+    7E803410D70
+- expected_values:
     LAMBDA11_CURRENT: 1.0069
     O2S11_CURRENT: 0.01172
   response: |-
