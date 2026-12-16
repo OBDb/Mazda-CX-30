@@ -9,5 +9,20 @@ test_cases:
     7E803411121
     7E803410D26
 - expected_values:
+    TP: 20.78431
+  response: |-
+    7E803411135
+    7E803410D79
+- expected_values:
+    TP: 24.70588
+  response: |-
+    7E80341113F
+    7E803410D74
+- expected_values:
+    TP: 26.66667
+  response: |-
+    7E803411144
+    7E803410D79
+- expected_values:
     TP: 91.76471
   response: 7E8034111EA

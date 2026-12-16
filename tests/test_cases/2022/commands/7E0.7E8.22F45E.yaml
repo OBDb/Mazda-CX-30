@@ -14,8 +14,23 @@ test_cases:
     7E80562F45E007D
     7E803410D5F
 - expected_values:
+    CX30_ENG_FUEL_RATE: 6.95
+  response: |-
+    7E80562F45E008B
+    7E803410D71
+- expected_values:
+    CX30_ENG_FUEL_RATE: 10.7
+  response: |-
+    7E80562F45E00D6
+    7E803410D70
+- expected_values:
     CX30_ENG_FUEL_RATE: 12.75
   response: 7E80562F45E00FF
+- expected_values:
+    CX30_ENG_FUEL_RATE: 13
+  response: |-
+    7E80562F45E0104
+    7E803410D79
 - expected_values:
     CX30_ENG_FUEL_RATE: 28.95
   response: 7E80562F45E0243
