@@ -14,5 +14,5 @@ test_cases:
     7E80462F40D43
     7E803410D43
 - expected_values:
-    CX30_VSS: 142
-  response: 7E80462F40D8E
+    CX30_VSS: 152
+  response: 7E80462F40D98
