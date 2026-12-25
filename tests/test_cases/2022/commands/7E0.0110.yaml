@@ -22,10 +22,10 @@ test_cases:
     7E80441100776
     7E803410D79
 - expected_values:
-    MAF: 28.73
+    MAF: 25.79
   response: |-
-    7E80441100B39
-    7E803410D78
+    7E80441100A13
+    7E803410D79
 - expected_values:
     MAF: 62.57
   response: |-
