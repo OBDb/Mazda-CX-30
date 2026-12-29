@@ -19,9 +19,9 @@ test_cases:
     7E803412F60
     7E803410D6D
 - expected_values:
-    FLI: 65.4902
+    FLI: 54.11765
   response: |-
-    7E803412FA7
+    7E803412F8A
     7E803410D00
 - expected_values:
     FLI: 87.84314
